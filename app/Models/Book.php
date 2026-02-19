@@ -17,10 +17,13 @@ class Book extends Model
         'copies_available',
         'status',
     ];
+<<<<<<< HEAD
 
     public function loans()
 {
     return $this->hasMany(Loan::class);
 }
 
+=======
+>>>>>>> a53added1940a65d0c1b897bc25baf4565c0e15d
 }
